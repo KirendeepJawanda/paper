@@ -2,8 +2,8 @@
 Aircraft measurements and simulations of biomass burning aerosols over West Africa
 
 # Author
-Kirendeep Jawanda
 John Smith
+Kirendeep Jawanda
 
 # Introduction
 We present aircraft measurements of BBOA over West Africa.
