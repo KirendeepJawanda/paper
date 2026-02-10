@@ -2,7 +2,7 @@
 Aircraft measurements and simulations of biomass burning aerosols over West Africa
 
 # Author
-Kirendeep Jawanda
+Kirendeep Jawanda, University of Manchester
 John Smith
 
 # Introduction
