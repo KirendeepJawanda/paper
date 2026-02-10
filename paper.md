@@ -21,3 +21,6 @@ The model is detailed in Smith et al., 2002.
 
 # Results
 The simulates indication of coagulation. 
+
+# Figures
+Figures go in their own section in a draft paper.
