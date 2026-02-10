@@ -1,8 +1,9 @@
 # Title
-Biomass burning aerosols over West Africa
+Simulations of biomass burning aerosols over West Africa
 
 #Author
 Kirendeep Jawanda
+John Smith
 
 #Introduction
 We present aircraft measurements of BBOA over West Africa.
