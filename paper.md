@@ -14,3 +14,8 @@ Jones et al (1998) conducted several studies in this region.
 
 #Simulations
 We simulate the evolution of the particle sizes as they are transported away from the source region. 
+
+#Methodology
+We compared our measurements of aging with a model simulation. 
+The model is detailed in Smith et al., 2002.
+
